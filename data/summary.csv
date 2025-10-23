@@ -1,0 +1,5 @@
+graph,V,E,kruskalCost,primCost,kruskalTimeMs,primTimeMs,kruskalComparisons,primComparisons,kruskalFinds,kruskalUnions,connected
+small-1,4,4,6,6,1,1,6,3,7,3,true
+medium-1,6,8,12,12,0,0,17,18,13,5,true
+large-1,10,12,34,34,0,0,28,36,25,9,true
+disconnected-1,5,2,7,7,0,0,1,0,4,2,false
