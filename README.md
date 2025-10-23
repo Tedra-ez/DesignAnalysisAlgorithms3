@@ -139,14 +139,28 @@ mvn test
 | Best for | Sparse graphs | Dense graphs |
 | Complexity | O(E log E) | O(E log V) |
 | Key Concept | Global edge sorting | Local vertex growth |
+## 🏅 Extra Bonus — Performance Visualization
+This project includes an additional visualization feature that graphically compares the execution performance of both algorithms.
 
+After running the program, two files are generated in the data/ folder:
+- 	📄 summary.csv — contains numeric performance results
+- 	🖼️ performance_chart.png — visual line chart comparing Kruskal and Prim
+
+# 📊 Chart Overview:
+- 	X-axis: Graph names (small-1, medium-1, large-1, etc.)
+- 	Y-axis: Execution time (milliseconds)
+- 	🔵 Kruskal’s Algorithm vs 🟢 Prim’s Algorithm
+
+The chart is created automatically using JFreeChart and updates whenever the CSV data changes, providing a clear visual comparison of efficiency.
 ## 📚 References
+
 
 - Lecture 6: DSU and MST — *Olzhas Aimukhambetov, Astana IT University*
 
 ## 🧾 Conclusion
 
-- Both **Prim’s** and **Kruskal’s** algorithms successfully compute the Minimum Spanning Tree (MST).
-- **Kruskal’s algorithm** performs better on **sparse graphs**, while **Prim’s algorithm** is more efficient on **dense graphs**.
-- Both produce identical MST costs, confirming algorithmic correctness.
-- For practical city transportation networks with many connections, **Prim’s** is generally preferred due to its faster performance with adjacency lists.  
+- Both **Prim’s** and **Kruskal’s** algorithms successfully compute the **Minimum Spanning Tree (MST).**
+- **Kruskal’s Algorithm** performs better on **sparse graphs**, while **Prim’s Algorithm** is more efficient on **dense graphs**.
+- Both produce identical **MST costs**, confirming **algorithmic correctness**.
+- practical **city transportation networks** with many connections, **Prim’s Algorithm** is generally preferred due to its **faster performance** with adjacency lists.
+
